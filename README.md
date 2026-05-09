@@ -29,7 +29,6 @@ A responsive Pokémon Search App that allows users to search for Pokémon using 
 Through this project, I practiced:
 - API integration using `fetch()`
 - Async/Await in JavaScript
-- DOM manipulation
 - Event handling
 - Dynamic content rendering
 - Responsive web design
